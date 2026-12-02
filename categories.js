@@ -3,63 +3,70 @@ const allCategories = {
     "charadesign": {
       "title": "Charadesign",
       "dir": "images_portfolio/charadesign/",
-      "vignette": "Chara_1A.jpg",
+      "vignette": "Chara_01A.jpg",
       "content": [
-        { "file": "Chara_1A.jpg", "text": "" },
-        { "file": "Chara_2A.jpg", "text": "" },
-        { "file": "Chara_3A.jpg", "text": "" },
-        { "file": "Chara_4A.jpg", "text": "" },
-        { "file": "Chara_5A.jpg", "text": "" },
-        { "file": "Chara_5B.jpg", "text": "" },
-        { "file": "Chara_5C.jpg", "text": "" },
-        { "file": "Chara_5D.jpg", "text": "" },
-        { "file": "Chara_5E.jpg", "text": "" },
-        { "file": "Chara_5F.jpg", "text": "" },
-        { "file": "Chara_5G.jpg", "text": "" }
+        { "file": "Chara_01A.jpg", "text": "" },
+        { "file": "Chara_02A.jpg", "text": "" },
+        { "file": "Chara_03A.jpg", "text": "" },
+        { "file": "Chara_04A.jpg", "text": "" },
+        { "file": "Chara_05A.jpg", "text": "" },
+        { "file": "Chara_05B.jpg", "text": "" },
+        { "file": "Chara_05C.jpg", "text": "" },
+        { "file": "Chara_05D.jpg", "text": "" },
+        { "file": "Chara_05E.jpg", "text": "" },
+        { "file": "Chara_05F.jpg", "text": "" },
+        { "file": "Chara_05G.jpg", "text": "" }
       ]
     },
     "illustration": {
       "title": "Illustration",
       "dir": "images_portfolio/illustration/",
-      "vignette": "Illu_1A.jpg",
+      "vignette": "Illu_01A.jpg",
       "content": [
-        { "file": "Illu_1A.jpg", "text": "" },
-        { "file": "Illu_2A.jpg", "text": "" },
-        { "file": "Illu_3A.jpg", "text": "" },
-        { "file": "Illu_4A.jpg", "text": "" },
-        { "file": "Illu_4B.jpg", "text": "" },
-        { "file": "Illu_4C.jpg", "text": "" },
-        { "file": "Illu_5A.jpg", "text": "" },
-        { "file": "Illu_6A.jpg", "text": "" },
-        { "file": "Illu_7A.jpg", "text": "" },
-        { "file": "Illu_8A.jpg", "text": "" },
-        { "file": "Illu_9A.jpg", "text": "" }
+        { "file": "Illu_01A.jpg", "text": "" },
+        { "file": "Illu_02A.jpg", "text": "" },
+        { "file": "Illu_03A.jpg", "text": "" },
+        { "file": "Illu_04A.jpg", "text": "" },
+        { "file": "Illu_04B.jpg", "text": "" },
+        { "file": "Illu_04C.jpg", "text": "" },
+        { "file": "Illu_05A.jpg", "text": "" },
+        { "file": "Illu_06A.jpg", "text": "" },
+        { "file": "Illu_07A.jpg", "text": "" },
+        { "file": "Illu_08A.jpg", "text": "" },
+        { "file": "Illu_09A.jpg", "text": "" },
+        { "file": "Illu_10A.jpg", "text": "" },
+        { "file": "Illu_10B.jpg", "text": "" },
+        { "file": "Illu_10C.jpg", "text": "" },
+        { "file": "Illu_10D.jpg", "text": "" },
+        { "file": "Illu_10E.jpg", "text": "" }
       ]
     },
     "jeux_societe": {
       "title": "Jeux de société",
       "dir": "images_portfolio/jeux_societe/",
-      "vignette": "Jeux_1A.jpg",
+      "vignette": "Jeux_01A.jpg",
       "content": [
-        { "file": "Jeux_1A.jpg", "text": "Illustration de cartes de jeu dans le cadre d'un stage avec Jules Dubost" },
-        { "file": "Jeux_1B.jpg", "text": "" },
-        { "file": "Jeux_1C.jpg", "text": "" },
-        { "file": "Jeux_2A.jpg", "text": "" },
-        { "file": "Jeux_3A.jpg", "text": "" },
-        { "file": "Jeux_4A.jpg", "text": "" },
-        { "file": "Jeux_5A.jpg", "text": "" },
-        { "file": "Jeux_5B.jpg", "text": "" }
+        { "file": "Jeux_01A.jpg", "text": "Illustration de cartes de jeu dans le cadre d'un stage avec Jules Dubost" },
+        { "file": "Jeux_01B.jpg", "text": "" },
+        { "file": "Jeux_01C.jpg", "text": "" },
+        { "file": "Jeux_02A.jpg", "text": "" },
+        { "file": "Jeux_03A.jpg", "text": "" },
+        { "file": "Jeux_04A.jpg", "text": "" },
+        { "file": "Jeux_05A.jpg", "text": "" },
+        { "file": "Jeux_05B.jpg", "text": "" }
       ]
     },
     "livres": {
       "title": "Livres",
       "dir": "images_portfolio/livres/",
-      "vignette": "Livres_1A.jpg",
+      "vignette": "Livres_01A.jpg",
       "content": [
-        { "file": "Livres_1A.jpg", "text": "Couverture d'un livre jeunesse" },
-        { "file": "Livres_2A.jpg", "text": "Couverture d'une bande-dessinée ado" },
-        { "file": "Livres_3A.jpg", "text": "Couverture d'un roman - Commande d'un particulier" },
-        { "file": "Livres_4A.jpg", "text": "Couverture et vignette d'un livre illustré" }
+        { "file": "Livres_01A.jpg", "text": "Couverture d'un livre jeunesse" },
+        { "file": "Livres_02A.jpg", "text": "Couverture d'une bande-dessinée ado" },
+        { "file": "Livres_03A.jpg", "text": "Couverture d'un roman - Commande d'un particulier" },
+        { "file": "Livres_04A.jpg", "text": "Couverture et vignette d'un livre illustré" },
+        { "file": "Livres_05A.jpg", "text": "" },
+        { "file": "Livres_06A.jpg", "text": "" }
       ]
     }
   },
@@ -68,7 +75,6 @@ const allCategories = {
       "title": "Corback",
       "dir": "images_projets/corback/",
       "vignette": "Corback_1A.jpg",
-	  "resumeProjet":"Corback était un projet de jeu que j'ai eu l'opportunité d'illustrer entièrement chez Nostromo Éditions. Un jeu de cartes familial et compétitif sur le thème des corbeaux, non édité à ce jour.",
       "content": [
         { "file": "Corback_1A.jpg", "text": "Couverture de la boîte" },
         { "file": "Corback_2A.jpg", "text": "Charadesign et recherches" },
@@ -92,7 +98,6 @@ const allCategories = {
       "title": "Drako",
       "dir": "images_projets/drako/",
       "vignette": "Drako_1A.jpg",
-	  "resumeProjet":"À l'occasion de mon stage chez Nostromo Éditions, j'ai eu l'opportunité de collaborer avec l'illustratrice Julie Gruet sur Drako, une extension du jeu Aetherya, sorti en 2025. J'ai notamment travaillé sur la pictographie des cartes et réalisé une proposition pour la couverture de la boîte.",
       "content": [
         { "file": "Drako_1A.jpg", "text": "Proposition de couverture" },
         { "file": "Drako_2A.jpg", "text": "Pictographie" },
@@ -103,7 +108,6 @@ const allCategories = {
       "title": "Grimm's investigations",
       "dir": "images_projets/grimms/",
       "vignette": "Grimms_1A.jpg",
-	  "resumeProjet":"Grimm's Investigations est un projet de livre-jeu illustré qui vient conclure ma licence en illustration au sein de l'école de Condé. Il est accessible à partir de 8 ans et est composé d'une boîte de rangement contenant un livre illustré narratif ainsi que des cartes de jeu. Dans cette enquête immersive, le lecteur incarne Wilhelm Grimm afin de retrouver le Petit Chaperon Rouge qui s'est échappé de son conte.",
       "content": [
         { "file": "Grimms_1A.jpg", "text": "Couverture du livre" },
         { "file": "Grimms_2A.jpg", "text": "Boîte de rangement, livre et cartes" },
@@ -123,10 +127,9 @@ const allCategories = {
       ]
     },
     "tas_une_tache": {
-      "title": "T'as une tache, pistache !",
+      "title": "T'as une tâche, pistache !",
       "dir": "images_projets/tas_une_tache/",
       "vignette": "Tache_1A.jpg",
-	  "resumeProjet":"T'as une tache, pistache ! est un album jeunesse autour de la maladie de Sturge Weber. Nous avons inité une campagne de financement participatif qui permet d'envoyer des exemplaires imprimés aux donateurs.\n(Pour participer : https://fr.ulule.com/livre-tas-une-tache/) L'autrice et moi-même avons réalisé l'entièreté du livre afin de sensibiliser aux maladies rares.",
       "content": [
         { "file": "Tache_1A.jpg", "text": "" },
         { "file": "Tache_2A.jpg", "text": "Charadesign" },

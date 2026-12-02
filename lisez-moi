@@ -85,24 +85,20 @@ et sur le tel ouvrir par ex
 http://192.168.1.26:8000/portfolio.html
 (ATTENTION aux espaces auto après le point)
 
+###########################################################
+si clé SSH est ok sur le pc, simplement faire
 
-dépôt github : PUSH SYNCHRO  upload
-TERMINAL ouvrir sur racine (là où il y a index.html)
-
-ssh-add -c ~/.ssh/id_ed25519
+git add .
+git commit -m "mes modifications"
+git push
+#########################################################
 
 https://dorine-becker.github.io/DorineBeckerIllustration2026/
 gnrsgn@gmail.com
 DorineManosq04ocatar
-pour les push de Git on a généré et lié une clé ssh ici :
-SHA256:4jjOP5l97vBZs9EYadzw/qLvkf3+0o7NOa8pBe7Q3HA gnrsgn@gmail.com
 PAssPhrase
 DorineManosq04ocatar
 
 ==================
-git status
-git add -A
-git commit -m "bla"
-SSH_AUTH_SOCK= git push origin main
 
 
