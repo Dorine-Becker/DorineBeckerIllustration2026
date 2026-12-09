@@ -6,7 +6,7 @@ MISE A JOUR DU CONTENU DES PAGES
 Mettre tous les fichiers IMAGES à leur place : 
 dans des répertoires dont le nom commence par 'images'
 
-2. Effacer "anciens_commentaires.json" et renommer "commentaires.json" en "anciens_commentaires.json"
+2. Renommer "commentaires.json" en "anciens_commentaires.json"
 
 3. Lancer :
 python3 refaire_commentaires.py

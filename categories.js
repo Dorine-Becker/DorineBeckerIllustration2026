@@ -130,7 +130,7 @@ const allCategories = {
       ]
     },
     "tas_une_tache": {
-      "title": "T'as une tâche, pistache !",
+      "title": "T'as une tache, pistache !",
 	  "resumeProjet":"T'as une tache, pistache ! est un album jeunesse auto-édité autour de la maladie de Sturge Weber. Si vous souhaitez acheter un exemplaire, contactez-moi !!",
       "dir": "images_projets/tas_une_tache/",
       "vignette": "Tache_1A.jpg",
