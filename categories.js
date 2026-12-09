@@ -30,10 +30,10 @@ const allCategories = {
         { "file": "Illu_04B.jpg", "text": "" },
         { "file": "Illu_04C.jpg", "text": "" },
         { "file": "Illu_05A.jpg", "text": "" },
-        { "file": "Illu_06A.jpg", "text": "" },
+        { "file": "Illu_06A.jpg", "text": "Commande d'une affiche décorative pour l'entreprise Valco Kem" },
         { "file": "Illu_07A.jpg", "text": "" },
         { "file": "Illu_08A.jpg", "text": "" },
-        { "file": "Illu_09A.jpg", "text": "" },
+        { "file": "Illu_09A.jpg", "text": "Illustration commandée par la commune des Taillades pour l'événement organisé autour de l'éclipse solaire du 12 août 2026" },
         { "file": "Illu_10A.jpg", "text": "" },
         { "file": "Illu_10B.jpg", "text": "" },
         { "file": "Illu_10C.jpg", "text": "" },
@@ -61,10 +61,10 @@ const allCategories = {
       "dir": "images_portfolio/livres/",
       "vignette": "Livres_01A.jpg",
       "content": [
-        { "file": "Livres_01A.jpg", "text": "Couverture d'un livre jeunesse" },
-        { "file": "Livres_02A.jpg", "text": "Couverture d'une bande-dessinée ado" },
-        { "file": "Livres_03A.jpg", "text": "Couverture d'un roman - Commande d'un particulier" },
-        { "file": "Livres_04A.jpg", "text": "Couverture et vignette d'un livre illustré" },
+        { "file": "Livres_01A.jpg", "text": "" },
+        { "file": "Livres_02A.jpg", "text": "" },
+        { "file": "Livres_03A.jpg", "text": "" },
+        { "file": "Livres_04A.jpg", "text": "" },
         { "file": "Livres_05A.jpg", "text": "" },
         { "file": "Livres_06A.jpg", "text": "" }
       ]
@@ -74,6 +74,7 @@ const allCategories = {
     "corback": {
       "title": "Corback",
       "dir": "images_projets/corback/",
+	  "resumeProjet":"Corback était un projet de jeu que j'ai eu l'opportunité d'illustrer entièrement chez Nostromo Éditions. Un jeu de cartes familial et compétitif sur le thème des corbeaux, non édité à ce jour.",
       "vignette": "Corback_1A.jpg",
       "content": [
         { "file": "Corback_1A.jpg", "text": "Couverture de la boîte" },
@@ -96,6 +97,7 @@ const allCategories = {
     },
     "drako": {
       "title": "Drako",
+	  "resumeProjet":"À l'occasion de mon stage chez Nostromo Éditions, j'ai eu l'opportunité de collaborer avec l'illustratrice Julie Gruet sur Drako, une extension du jeu Aetherya, sorti en 2025. J'ai notamment travaillé sur la pictographie des cartes et réalisé une proposition pour la couverture de la boîte.",
       "dir": "images_projets/drako/",
       "vignette": "Drako_1A.jpg",
       "content": [
@@ -106,6 +108,7 @@ const allCategories = {
     },
     "grimms": {
       "title": "Grimm's investigations",
+	  "resumeProjet":"Grimm's Investigations est un projet de livre-jeu illustré qui vient conclure ma licence en illustration au sein de l'école de Condé. Il est accessible à partir de 8 ans et est composé d'une boîte de rangement contenant un livre illustré narratif ainsi que des cartes de jeu. Dans cette enquête immersive, le lecteur incarne Wilhelm Grimm afin de retrouver le Petit Chaperon Rouge qui s'est échappé de son conte.",
       "dir": "images_projets/grimms/",
       "vignette": "Grimms_1A.jpg",
       "content": [
@@ -123,11 +126,12 @@ const allCategories = {
         { "file": "Grimms_4E.jpg", "text": "" },
         { "file": "Grimms_4F.jpg", "text": "" },
         { "file": "Grimms_5A.jpg", "text": "Dos des cartes" },
-        { "file": "Grimms_6A.jpg", "text": "" }
+        { "file": "Grimms_6A.jpg", "text": "Stand pour l'examen oral à Condé" }
       ]
     },
     "tas_une_tache": {
       "title": "T'as une tâche, pistache !",
+	  "resumeProjet":"T'as une tache, pistache ! est un album jeunesse auto-édité autour de la maladie de Sturge Weber. Si vous souhaitez acheter un exemplaire, contactez-moi !!",
       "dir": "images_projets/tas_une_tache/",
       "vignette": "Tache_1A.jpg",
       "content": [

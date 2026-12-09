@@ -89,7 +89,7 @@ http://192.168.1.26:8000/portfolio.html
 si clé SSH est ok sur le pc, simplement faire
 
 git add .
-git commit -m "mes modifications"
+git commit -m "Mise à jour des images du portfolio"
 git push
 #########################################################
 
